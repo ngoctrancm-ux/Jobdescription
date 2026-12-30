@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản mô tả công việc — Chuyên viên Marketing và Phát triển tuyển sinh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b3b75;
+    --blue:#0e5aa8;
+    --blue-2:#1d7fd6;
+    --teal:#0e8f8c;
+    --teal-soft:#e6f5f4;
+    --blue-soft:#e8f1fb;
+    --amber:#f59e0b;
+    --amber-soft:#fef3e0;
+    --ink:#10233f;
+    --muted:#5a6b85;
+    --line:#e2e9f3;
+    --bg:#f3f7fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(11,59,117,.07);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    font-size:15px;
+  }
+  .container{max-width:1120px;margin:0 auto;padding:0 24px}
+  a{color:inherit;text-decoration:none}
+
+  /* ===== Hero ===== */
+  .hero{
+    background:linear-gradient(135deg,#082c59 0%,var(--navy) 38%,var(--blue) 72%,var(--teal) 100%);
+    color:#fff;
+    padding:56px 0 64px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::before,.hero::after{
+    content:"";position:absolute;border-radius:50%;filter:blur(8px);opacity:.18;
+    background:#fff;
+  }
+  .hero::before{width:340px;height:340px;right:-110px;top:-120px}
+  .hero::after{width:240px;height:240px;left:-80px;bottom:-130px}
+  .hero .container{position:relative;z-index:1}
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:7px 16px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.06em;
+    text-transform:uppercase;
+  }
+  .hero-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#7ef0d8;box-shadow:0 0 0 4px rgba(126,240,216,.25)}
+  .hero h1{font-size:34px;font-weight:900;line-height:1.25;margin:22px 0 8px;max-width:820px}
+  .hero .en{font-size:17px;font-weight:600;color:#cfe6ff;letter-spacing:.02em}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .hero-chip{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+    padding:9px 16px;border-radius:12px;font-size:13.5px;font-weight:500;
+  }
+  .hero-chip svg{flex:none}
+  .hero-goal{
+    margin-top:28px;background:rgba(255,255,255,.10);
+    border-left:4px solid #7ef0d8;border-radius:12px;padding:18px 22px;
+    font-size:15px;color:#eaf4ff;max-width:880px;
+  }
+  .hero-goal b{color:#fff}
+
+  /* ===== Sticky nav ===== */
+  nav.toc{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.toc .container{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+  nav.toc a{
+    white-space:nowrap;font-size:13.5px;font-weight:600;color:var(--muted);
+    padding:7px 14px;border-radius:999px;
+  }
+  nav.toc a:hover{background:var(--blue-soft);color:var(--blue)}
+
+  /* ===== Sections ===== */
+  section{padding:44px 0 6px}
+  .sec-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:22px}
+  .sec-num{
+    flex:none;width:44px;height:44px;border-radius:13px;
+    background:linear-gradient(135deg,var(--blue),var(--teal));
+    color:#fff;display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:16px;box-shadow:var(--shadow);
+  }
+  .sec-head h2{font-size:22px;font-weight:800;color:var(--navy);line-height:1.3}
+  .sec-head p{font-size:13.5px;color:var(--muted);margin-top:3px}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;
+  }
+
+  /* ===== I. Thông tin chung ===== */
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .info-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .info-item .label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--blue);display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .info-item .value{font-size:14.5px;font-weight:600;color:var(--ink)}
+  .info-item .sub{font-size:13px;color:var(--muted);font-weight:500;margin-top:2px}
+
+  /* ===== III. Mô tả công việc ===== */
+  .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px}
+  .work-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .work-card .wc-head{display:flex;align-items:center;gap:14px;padding:18px 22px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#f7fbff,#fff)}
+  .wc-icon{flex:none;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+  .wc-head h3{font-size:15.5px;font-weight:800;color:var(--navy)}
+  .wc-head .wc-count{font-size:12px;font-weight:600;color:var(--muted)}
+  .work-card ol{list-style:none;padding:16px 22px 20px;display:flex;flex-direction:column;gap:11px}
+  .work-card li{display:flex;gap:11px;font-size:14px;color:#27395a}
+  .work-card li .no{
+    flex:none;width:22px;height:22px;border-radius:7px;background:var(--blue-soft);color:var(--blue);
+    font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px;
+  }
+  .work-card.teal .wc-icon{background:var(--teal-soft)}
+  .work-card.teal .no{background:var(--teal-soft);color:var(--teal)}
+  .work-card.amber .wc-icon{background:var(--amber-soft)}
+  .work-card.amber .no{background:var(--amber-soft);color:#b45309}
+  .work-card.violet .wc-icon{background:#f0eafd}
+  .work-card.violet .no{background:#f0eafd;color:#6d28d9}
+
+  /* ===== IV. Yêu cầu ===== */
+  .req-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .req-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;gap:14px}
+  .req-card .r-icon{flex:none;width:38px;height:38px;border-radius:11px;background:var(--blue-soft);color:var(--blue);display:flex;align-items:center;justify-content:center}
+  .req-card h4{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:3px}
+  .req-card p{font-size:13.5px;color:var(--muted)}
+
+  /* ===== V. KPI ===== */
+  .kpi-table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .kpi-table th,.kpi-table td{padding:14px 18px;text-align:left;font-size:14px;border-bottom:1px solid var(--line)}
+  .kpi-table thead th{background:var(--navy);color:#fff;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+  .kpi-table tbody tr:last-child td{border-bottom:none}
+  .kpi-table td.group{font-weight:700;color:var(--navy)}
+  .kpi-table td.criterion{color:var(--muted)}
+  .kpi-table td.weight{font-weight:800;color:var(--blue);white-space:nowrap}
+  .bar-cell{min-width:150px}
+  .bar{height:9px;border-radius:99px;background:#edf2f9;overflow:hidden}
+  .bar > i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--blue-2),var(--teal))}
+  .kpi-note{margin-top:16px;background:var(--amber-soft);border:1px solid #fbd98a;border-radius:14px;padding:16px 20px;font-size:13.5px;color:#7c4a06}
+  .kpi-note b{color:#92400e}
+  .stack-wrap{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .stack-wrap h4{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:14px}
+  .stack{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:700;color:#fff}
+  .stack span{display:flex;align-items:center;justify-content:center;padding:0 10px;white-space:nowrap}
+  .seg-a{background:linear-gradient(135deg,var(--blue),var(--blue-2));flex:85}
+  .seg-b{background:var(--teal);flex:10}
+  .seg-c{background:#94a3b8;flex:5}
+  .legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-size:13px;color:var(--muted)}
+  .legend span{display:inline-flex;align-items:center;gap:8px}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+
+  /* ===== VI + VII lists ===== */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.two-col{grid-template-columns:1fr}}
+  .check-list{list-style:none;display:flex;flex-direction:column;gap:12px}
+  .check-list li{display:flex;gap:12px;font-size:14px;color:#27395a}
+  .check-list li svg{flex:none;margin-top:3px}
+
+  /* ===== Footer ===== */
+  footer{margin-top:48px;background:linear-gradient(135deg,#082c59,var(--navy) 60%,#0c6d8a);color:#e7f2ff;padding:40px 0 34px}
+  footer h3{font-size:19px;font-weight:800;margin-bottom:8px}
+  footer p{font-size:14px;color:#cfe4fa;max-width:760px}
+  .foot-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .foot-tags span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:8px 15px;border-radius:999px;font-size:13px;font-weight:600}
+  .foot-copy{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);font-size:12.5px;color:#a9c8ea}
+
+  @media(max-width:640px){
+    .hero h1{font-size:26px}
+    .sec-head h2{font-size:19px}
+  }
+  @media print{
+    nav.toc{display:none}
+    body{background:#fff}
+    section{padding:20px 0}
+    .card,.work-card,.info-item,.req-card{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="container">
+    <span class="hero-eyebrow"><span class="dot"></span>Trung tâm Ngoại ngữ và Tin học · Tuyển dụng</span>
+    <h1>Chuyên viên Marketing và Phát triển tuyển sinh</h1>
+    <div class="en">Marketing &amp; Enrollment Development Officer</div>
+    <div class="hero-meta">
+      <span class="hero-chip">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        Hình thức: Toàn thời gian
+      </span>
+      <span class="hero-chip">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10h-4l-1.5 4h-5l-1.5-4H2"/><path d="M5 10V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/></svg>
+        Báo cáo: Ban Giám đốc Trung tâm
+      </span>
+      <span class="hero-chip">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+        Định nghĩa vụ giảng dạy: 60–120 tiết/năm
+      </span>
+    </div>
+    <div class="hero-goal">
+      <b>Mục tiêu vị trí:</b> Tham mưu Ban Giám đốc Trung tâm xây dựng và triển khai chiến lược marketing, tuyển sinh; nghiên cứu nhu cầu thị trường, phát triển các chương trình đào tạo, mở rộng đối tượng khách hàng và nâng cao nhận diện thương hiệu Trung tâm. Đồng thời, thực hiện nhiệm vụ giảng dạy theo chuyên môn và định mức được giao.
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAV ================= -->
+<nav class="toc">
+  <div class="container">
+    <a href="#tongquan">I. Thông tin chung</a>
+    <a href="#muctieu">II. Mục tiêu</a>
+    <a href="#congviec">III. Mô tả công việc</a>
+    <a href="#yeucau">IV. Yêu cầu tuyển dụng</a>
+    <a href="#kpi">V. KPI đánh giá</a>
+    <a href="#quyenhan">VI. Quyền hạn</a>
+    <a href="#quyenloi">VII. Quyền lợi</a>
+  </div>
+</nav>
+
+<main class="container">
+
+  <!-- ================= I. THÔNG TIN CHUNG ================= -->
+  <section id="tongquan">
+    <div class="sec-head">
+      <div class="sec-num">I</div>
+      <div>
+        <h2>Thông tin chung</h2>
+        <p>Thông tin cơ bản về vị trí làm việc</p>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>Chức danh</div>
+        <div class="value">Chuyên viên Marketing và Phát triển tuyển sinh</div>
+      </div>
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>Tên tiếng Anh</div>
+        <div class="value">Marketing &amp; Enrollment Development Officer</div>
+      </div>
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>Đơn vị công tác</div>
+        <div class="value">Trung tâm Ngoại ngữ và Tin học</div>
+      </div>
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Hình thức làm việc</div>
+        <div class="value">Toàn thời gian</div>
+      </div>
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Quản lý trực tiếp</div>
+        <div class="value">Ban Giám đốc Trung tâm</div>
+      </div>
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 3 5-6"/></svg>Nhiệm vụ chính</div>
+        <div class="value">Marketing, tham mưu chiến lược và phát triển tuyển sinh</div>
+      </div>
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Nhiệm vụ kiêm nhiệm</div>
+        <div class="value">Giảng dạy theo năng lực chuyên môn</div>
+      </div>
+      <div class="info-item">
+        <div class="label"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Định mức giảng dạy nghĩa vụ</div>
+        <div class="value">60–120 tiết/năm</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= II. MỤC TIÊU ================= -->
+  <section id="muctieu">
+    <div class="sec-head">
+      <div class="sec-num">II</div>
+      <div>
+        <h2>Mục tiêu vị trí</h2>
+        <p>Định hướng kết quả công việc của vị trí</p>
+      </div>
+    </div>
+    <div class="card" style="border-left:4px solid var(--teal)">
+      <p style="font-size:15px;color:#27395a">Tham mưu Ban Giám đốc Trung tâm xây dựng và triển khai <b>chiến lược marketing, tuyển sinh</b>; nghiên cứu nhu cầu thị trường, phát triển các chương trình đào tạo, mở rộng đối tượng khách hàng và nâng cao <b>nhận diện thương hiệu</b> Trung tâm. Đồng thời, thực hiện nhiệm vụ <b>giảng dạy</b> theo chuyên môn và định mức được giao.</p>
+    </div>
+  </section>
+
+  <!-- ================= III. MÔ TẢ CÔNG VIỆC ================= -->
+  <section id="congviec">
+    <div class="sec-head">
+      <div class="sec-num">III</div>
+      <div>
+        <h2>Mô tả công việc</h2>
+        <p>Năm nhóm nhiệm vụ chính của vị trí</p>
+      </div>
+    </div>
+    <div class="work-grid">
+
+      <!-- 1 -->
+      <div class="work-card">
+        <div class="wc-head">
+          <div class="wc-icon" style="background:var(--blue-soft)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0e5aa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </div>
+          <div>
+            <h3>1. Nghiên cứu và tham mưu chiến lược</h3>
+            <div class="wc-count">6 nhiệm vụ</div>
+          </div>
+        </div>
+        <ol>
+          <li><span class="no">1</span><span>Nghiên cứu, khảo sát thị trường đào tạo ngoại ngữ và tin học; phân tích nhu cầu khách hàng, đối thủ cạnh tranh và xu hướng giáo dục.</span></li>
+          <li><span class="no">2</span><span>Tham mưu xây dựng chiến lược marketing và tuyển sinh theo tháng, quý, năm.</span></li>
+          <li><span class="no">3</span><span>Đề xuất phát triển các chương trình đào tạo mới phù hợp với nhu cầu thị trường và định hướng phát triển của Trung tâm.</span></li>
+          <li><span class="no">4</span><span>Tham mưu chính sách học phí, chương trình ưu đãi, chính sách tuyển sinh và chăm sóc học viên.</span></li>
+          <li><span class="no">5</span><span>Phân tích dữ liệu tuyển sinh, đánh giá hiệu quả các chương trình đào tạo và đề xuất giải pháp tăng trưởng doanh thu.</span></li>
+          <li><span class="no">6</span><span>Nghiên cứu, đề xuất các mô hình hợp tác, liên kết đào tạo với trường học, cơ quan, doanh nghiệp và các tổ chức trên địa bàn.</span></li>
+        </ol>
+      </div>
+
+      <!-- 2 -->
+      <div class="work-card teal">
+        <div class="wc-head">
+          <div class="wc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0e8f8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7v16L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+          </div>
+          <div>
+            <h3>2. Marketing và truyền thông</h3>
+            <div class="wc-count">8 nhiệm vụ</div>
+          </div>
+        </div>
+        <ol>
+          <li><span class="no">1</span><span>Xây dựng kế hoạch marketing tổng thể và kế hoạch truyền thông cho từng chương trình đào tạo.</span></li>
+          <li><span class="no">2</span><span>Xây dựng ý tưởng, định hướng nội dung truyền thông trên các nền tảng trực tuyến và trực tiếp.</span></li>
+          <li><span class="no">3</span><span>Phối hợp sản xuất bài viết, hình ảnh, video và các ấn phẩm phục vụ hoạt động quảng bá, tuyển sinh.</span></li>
+          <li><span class="no">4</span><span>Quản lý, phát triển và nâng cao hiệu quả các kênh truyền thông của Trung tâm.</span></li>
+          <li><span class="no">5</span><span>Lập kế hoạch, triển khai và theo dõi hiệu quả các chiến dịch quảng cáo, truyền thông.</span></li>
+          <li><span class="no">6</span><span>Đề xuất ý tưởng và phối hợp tổ chức các sự kiện, workshop, cuộc thi, hoạt động trải nghiệm nhằm quảng bá thương hiệu và thu hút học viên.</span></li>
+          <li><span class="no">7</span><span>Theo dõi ngân sách marketing, đo lường hiệu quả truyền thông và đề xuất phương án tối ưu chi phí.</span></li>
+          <li><span class="no">8</span><span>Ứng dụng công nghệ và các công cụ số vào hoạt động marketing, quản lý khách hàng và tuyển sinh.</span></li>
+        </ol>
+      </div>
+
+      <!-- 3 -->
+      <div class="work-card amber">
+        <div class="wc-head">
+          <div class="wc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+          </div>
+          <div>
+            <h3>3. Phát triển tuyển sinh</h3>
+            <div class="wc-count">8 nhiệm vụ</div>
+          </div>
+        </div>
+        <ol>
+          <li><span class="no">1</span><span>Xây dựng kế hoạch tuyển sinh theo từng nhóm đối tượng và chương trình đào tạo.</span></li>
+          <li><span class="no">2</span><span>Tìm kiếm, tiếp cận và phát triển nguồn khách hàng tiềm năng.</span></li>
+          <li><span class="no">3</span><span>Phối hợp tư vấn tuyển sinh, giới thiệu chương trình và lộ trình đào tạo.</span></li>
+          <li><span class="no">4</span><span>Phối hợp xây dựng quy trình tiếp nhận, chăm sóc và chuyển đổi khách hàng tiềm năng thành học viên.</span></li>
+          <li><span class="no">5</span><span>Phát triển các kênh tuyển sinh trực tiếp, trực tuyến và thông qua đối tác.</span></li>
+          <li><span class="no">6</span><span>Tham gia các hoạt động kết nối, giới thiệu chương trình đào tạo tại trường học, cơ quan và doanh nghiệp.</span></li>
+          <li><span class="no">7</span><span>Theo dõi tỷ lệ chuyển đổi, tỷ lệ tái đăng ký và mức độ hài lòng của học viên.</span></li>
+          <li><span class="no">8</span><span>Chịu trách nhiệm về các chỉ tiêu tuyển sinh được giao.</span></li>
+        </ol>
+      </div>
+
+      <!-- 4 -->
+      <div class="work-card violet">
+        <div class="wc-head">
+          <div class="wc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+          </div>
+          <div>
+            <h3>4. Giảng dạy và chuyên môn</h3>
+            <div class="wc-count">5 nhiệm vụ</div>
+          </div>
+        </div>
+        <ol>
+          <li><span class="no">1</span><span>Thực hiện giảng dạy theo năng lực chuyên môn và sự phân công của Ban Giám đốc Trung tâm.</span></li>
+          <li><span class="no">2</span><span>Hoàn thành định mức giảng dạy nghĩa vụ từ 60–120 tiết/năm.</span></li>
+          <li><span class="no">3</span><span>Soạn bài, chuẩn bị học liệu, kiểm tra và đánh giá kết quả học tập của học viên thuộc lớp phụ trách.</span></li>
+          <li><span class="no">4</span><span>Tham gia sinh hoạt chuyên môn, tập huấn và bồi dưỡng năng lực giảng dạy.</span></li>
+          <li><span class="no">5</span><span>Phối hợp xây dựng nội dung chuyên môn phục vụ các hoạt động trải nghiệm, dạy thử và tuyển sinh.</span></li>
+        </ol>
+      </div>
+
+      <!-- 5 -->
+      <div class="work-card">
+        <div class="wc-head">
+          <div class="wc-icon" style="background:var(--blue-soft)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0e5aa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg>
+          </div>
+          <div>
+            <h3>5. Hành chính và báo cáo</h3>
+            <div class="wc-count">4 nhiệm vụ</div>
+          </div>
+        </div>
+        <ol>
+          <li><span class="no">1</span><span>Xây dựng kế hoạch và báo cáo kết quả thực hiện nhiệm vụ định kỳ.</span></li>
+          <li><span class="no">2</span><span>Quản lý dữ liệu, hồ sơ liên quan đến marketing, tuyển sinh và đối tác.</span></li>
+          <li><span class="no">3</span><span>Soạn thảo các đề xuất, kế hoạch và văn bản thuộc phạm vi công việc phụ trách.</span></li>
+          <li><span class="no">4</span><span>Thực hiện các nhiệm vụ khác theo sự phân công của Ban Giám đốc Trung tâm.</span></li>
+        </ol>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= IV. YÊU CẦU ================= -->
+  <section id="yeucau">
+    <div class="sec-head">
+      <div class="sec-num">IV</div>
+      <div>
+        <h2>Yêu cầu tuyển dụng</h2>
+        <p>Tiêu chí ứng viên cần đáp ứng</p>
+      </div>
+    </div>
+    <div class="req-grid">
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+        <div><h4>Trình độ</h4><p>Tốt nghiệp đại học trở lên.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/></svg></div>
+        <div><h4>Chuyên ngành</h4><p>Ưu tiên Ngôn ngữ Anh, Sư phạm tiếng Anh, Marketing, Quản trị kinh doanh hoặc các ngành phù hợp.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/></svg></div>
+        <div><h4>Năng lực giảng dạy</h4><p>Đáp ứng điều kiện giảng dạy chương trình được phân công.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7v16L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
+        <div><h4>Năng lực marketing</h4><p>Có kiến thức về Digital Marketing, Content Marketing, nghiên cứu thị trường và phát triển thương hiệu.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
+        <div><h4>Năng lực chiến lược</h4><p>Có khả năng phân tích thị trường, lập kế hoạch và đề xuất giải pháp phát triển.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div><h4>Năng lực tuyển sinh</h4><p>Có khả năng tư vấn, phát triển khách hàng và xây dựng mối quan hệ với đối tác.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div><h4>Năng lực số</h4><p>Sử dụng tốt các công cụ văn phòng, thiết kế, truyền thông và phân tích dữ liệu.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
+        <div><h4>Kinh nghiệm</h4><p>Ưu tiên ứng viên có kinh nghiệm trong lĩnh vực giáo dục, marketing hoặc tuyển sinh.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="r-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <div><h4>Phẩm chất</h4><p>Chủ động, sáng tạo, nhạy bén với thị trường, có trách nhiệm và tư duy hướng đến kết quả.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= V. KPI ================= -->
+  <section id="kpi">
+    <div class="sec-head">
+      <div class="sec-num">V</div>
+      <div>
+        <h2>Chỉ số đánh giá hiệu quả công việc (KPI)</h2>
+        <p>Đánh giá theo nhóm chỉ tiêu, không chỉ dựa trên số lượng bài đăng truyền thông</p>
+      </div>
+    </div>
+
+    <table class="kpi-table">
+      <thead>
+        <tr><th>Nhóm KPI</th><th>Chỉ tiêu đề xuất</th><th style="width:220px">Trọng số</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="group">Tham mưu chiến lược</td>
+          <td class="criterion">Tối thiểu 01 đề xuất khả thi/quý</td>
+          <td class="weight">25%</td>
+        </tr>
+        <tr>
+          <td class="group">Kết quả tuyển sinh</td>
+          <td class="criterion">Hoàn thành chỉ tiêu tuyển sinh được giao</td>
+          <td class="weight">30%</td>
+        </tr>
+        <tr>
+          <td class="group">Hiệu quả marketing</td>
+          <td class="criterion">Hoàn thành kế hoạch, chỉ tiêu truyền thông và chuyển đổi khách hàng</td>
+          <td class="weight">20%</td>
+        </tr>
+        <tr>
+          <td class="group">Phát triển thị trường</td>
+          <td class="criterion">Phát triển nguồn khách hàng, đối tác và kênh tuyển sinh mới</td>
+          <td class="weight">10%</td>
+        </tr>
+        <tr>
+          <td class="group">Giảng dạy</td>
+          <td class="criterion">Hoàn thành 60–120 tiết nghĩa vụ/năm và đảm bảo chất lượng</td>
+          <td class="weight">10%</td>
+        </tr>
+        <tr>
+          <td class="group">Hành chính, báo cáo</td>
+          <td class="criterion">Đảm bảo tiến độ và chất lượng công việc</td>
+          <td class="weight">5%</td>
+        </tr>
+        <tr style="background:#f4f9ff;font-weight:800">
+          <td>Tổng cộng</td><td></td><td class="weight">100%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="stack-wrap">
+      <h4>Cơ cấu trọng số đánh giá nhân sự</h4>
+      <div class="stack">
+        <span class="seg-a">Marketing, chiến lược và tuyển sinh — 85%</span>
+        <span class="seg-b">Giảng dạy — 10%</span>
+        <span class="seg-c">Hành chính — 5%</span>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--blue-2)"></i>Marketing, chiến lược và tuyển sinh: 85%</span>
+        <span><i style="background:var(--teal)"></i>Giảng dạy: 10%</span>
+        <span><i style="background:#94a3b8"></i>Hành chính: 5%</span>
+      </div>
+    </div>
+
+    <div class="kpi-note">
+      <b>Lưu ý:</b> Trọng số trên là <b>trọng số đánh giá hiệu quả công việc</b>, không phải tỷ lệ phân bổ thời gian làm việc.
+    </div>
+  </section>
+
+  <!-- ================= VI + VII ================= -->
+  <section id="quyenhan">
+    <div class="sec-head">
+      <div class="sec-num">VI</div>
+      <div>
+        <h2>Quyền hạn</h2>
+        <p>Thẩm quyền được giao trong phạm vi công việc</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <ul class="check-list">
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e8f8c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            <span>Được chủ động nghiên cứu và đề xuất các chiến lược marketing, tuyển sinh và phát triển chương trình đào tạo.</span>
+          </li>
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e8f8c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            <span>Được tiếp cận dữ liệu cần thiết phục vụ công tác phân tích và tham mưu.</span>
+          </li>
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e8f8c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            <span>Được đề xuất ngân sách, nguồn lực và phương án triển khai các hoạt động marketing.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul class="check-list">
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e8f8c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            <span>Được phối hợp với giáo viên và các bộ phận liên quan để thực hiện nhiệm vụ.</span>
+          </li>
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e8f8c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            <span>Được đại diện Trung tâm làm việc với đối tác trong phạm vi được ủy quyền.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="quyenloi">
+    <div class="sec-head">
+      <div class="sec-num">VII</div>
+      <div>
+        <h2>Quyền lợi</h2>
+        <p>Chế độ đãi ngộ và cơ hội phát triển</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <ul class="check-list">
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e5aa8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zm0 0h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+            <span>Hưởng lương, thưởng và các chế độ theo quy định của Nhà trường.</span>
+          </li>
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e5aa8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+            <span>Được xem xét thưởng theo hiệu quả công việc và kết quả tuyển sinh.</span>
+          </li>
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e5aa8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+            <span>Được tạo điều kiện tham gia các khóa đào tạo, bồi dưỡng chuyên môn và nghiệp vụ.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul class="check-list">
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e5aa8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+            <span>Có cơ hội phát triển nghề nghiệp trong lĩnh vực quản lý giáo dục, marketing và phát triển thị trường.</span>
+          </li>
+          <li>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0e5aa8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span>Được xem xét thanh toán giờ giảng vượt định mức theo quy định hiện hành.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <h3>Ứng viên phù hợp</h3>
+    <p>Ứng viên quan tâm vị trí Chuyên viên Marketing và Phát triển tuyển sinh chuẩn bị hồ sơ theo tiêu chí tại Mục IV và liên hệ Ban Giám đốc Trung tâm Ngoại ngữ và Tin học để được hướng dẫn nộp hồ sơ.</p>
+    <div class="foot-tags">
+      <span>Marketing &amp; truyền thông số</span>
+      <span>Phát triển tuyển sinh</span>
+      <span>Tham mưu chiến lược</span>
+      <span>Giảng dạy 60–120 tiết/năm</span>
+      <span>Toàn thời gian</span>
+    </div>
+    <div class="foot-copy">Bản mô tả công việc (Job Description) — Chuyên viên Marketing và Phát triển tuyển sinh · Trung tâm Ngoại ngữ và Tin học</div>
+  </div>
+</footer>
+
+</body>
+</html>
